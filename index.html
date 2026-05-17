@@ -3,160 +3,231 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>JavaScript Assignment</title>
 </head>
-<body>
-    <!-- JavaScript Assignment
-1. Var, Let, Const
-1.	Waa maxay farqiga u dhexeeya var, let, iyo const? 
-2.	Goorma ayaa la isticmaalaa let halkii laga isticmaali lahaa var? 
-3.	Maxaa dhacaya haddii aad isku daydo inaad beddesho value-ga const? 
-4.	Samee 3 variable: 
-o	mid var 
-o	mid let 
-o	mid const 
-5.	Kee ka mid ah variable-yada ayaa block scope leh? 
-________________________________________
-2. Data Types
-6.	Sheeg noocyada data types ee JavaScript (ugu yaraan 5). 
-7.	Aqoonso data type-kan: 
-o	"Hello" 
-o	100 
-o	true 
-o	null 
-8.	Maxaa loo yaqaan Boolean data type? 
-9.	Farqiga u dhexeeya undefined iyo null? 
-10.	Samee example 3 variable oo kala ah: 
-•	string 
-•	number 
-•	boolean 
-________________________________________
 
-3. Arithmetic Operations
-11.	Sheeg 5 arithmetic operators ee JavaScript. 
-12.	Maxaa natiijo ah: 
+<body>
+
+    <center>
+        <h1>JavaScript Assignment</h1>
+        <hr width="80%">
+    </center>
+
+    <h2>1. Var, Let, Const</h2>
+
+    <p>
+        <b>var</b> → Wuxuu leeyahay function scope waxaana dib loo qeexi karaa.<br><br>
+
+        <b>let</b> → Wuxuu leeyahay block scope waana la cusboonaysiin karaa.<br><br>
+
+        <b>const</b> → Wuxuu leeyahay block scope qiimihiisana lama beddeli karo.
+    </p>
+
+    <hr>
+
+    <h2>2. Goorma ayaa la isticmaalaa let?</h2>
+
+    <p>
+        Marka variable-ka qiimihiisu is beddeli doono.
+    </p>
+
+    <hr>
+
+    <h2>3. Maxaa dhacaya haddii const la beddelo?</h2>
+
+    <p>
+        Waxay keentaa Error.
+    </p>
+
+    <hr>
+
+    <h2>4. Example Variables</h2>
+
+    <pre>
+var magac = "Ahmed";
+
+let daDa = 25;
+
+const dalka = "Somalia";
+    </pre>
+
+    <hr>
+
+    <h2>5. Block Scope leh</h2>
+
+    <p>
+        let iyo const.
+    </p>
+
+    <hr>
+
+    <h2>6. JavaScript Data Types</h2>
+
+    <ul>
+        <li>String</li>
+        <li>Number</li>
+        <li>Boolean</li>
+        <li>Null</li>
+        <li>Undefined</li>
+    </ul>
+
+    <hr>
+
+    <h2>7. Aqoonsiga Data Types</h2>
+
+    <p>
+        "Hello" → String <br>
+        100 → Number <br>
+        true → Boolean <br>
+        null → Null
+    </p>
+
+    <hr>
+
+    <h2>8. Boolean Data Type</h2>
+
+    <p>
+        Boolean wuxuu leeyahay laba value:
+        <b>true</b> iyo <b>false</b>.
+    </p>
+
+    <hr>
+
+    <h2>9. Undefined vs Null</h2>
+
+    <p>
+        undefined → value lama siin <br>
+        null → intentionally empty
+    </p>
+
+    <hr>
+
+    <h2>10. Different Data Types</h2>
+
+    <pre>
+let name = "Ali";
+
+let age = 20;
+
+let student = true;
+    </pre>
+
+    <hr>
+
+    <h2>11. Arithmetic Operators</h2>
+
+    <ul>
+        <li>+</li>
+        <li>-</li>
+        <li>*</li>
+        <li>/</li>
+        <li>%</li>
+    </ul>
+
+    <hr>
+
+    <h2>12. Output</h2>
+
+    <pre>
 let a = 10;
 let b = 5;
+
 console.log(a + b);
-13.	Maxaa natiijo ah: 
+
+// Output = 15
+    </pre>
+
+    <hr>
+
+    <h2>13. Output</h2>
+
+    <pre>
 console.log(20 - 7);
-14.	Maxaa dhacaya marka la isticmaalo % operator? 
-15.	Samee example ku saabsan: 
-•	multiplication 
-•	division 
-•	modulus 
-________________________________________
-4. Mixed Questions
-16.	Samee program isku daraya let + arithmetic operation. 
-17.	Samee 3 variable oo isticmaala different data types kadibna ku dar console.log. 
-18.	Sharax sababta JavaScript u tahay “weakly typed language”. 
-19.	Waa maxay output-ka code-kan? 
+
+// Output = 13
+    </pre>
+
+    <hr>
+
+    <h2>14. Modulus Operator (%)</h2>
+
+    <p>
+        Wuxuu soo saaraa remainder-ka.
+    </p>
+
+    <hr>
+
+    <h2>15. Arithmetic Examples</h2>
+
+    <pre>
+console.log(5 * 2);
+
+console.log(10 / 2);
+
+console.log(10 % 3);
+    </pre>
+
+    <hr>
+
+    <h2>16. let + Arithmetic</h2>
+
+    <pre>
 let x = 10;
-let y = "5";
-console.log(x + y);
-20.	Write a small program oo xisaabiya total price (price + tax).  -->
-
-
-    <h1>1</h1>
-    <p>
-    1) var Wuxuu leeyhy function scope waana la cusboonaysiin karaa ama dib ayaa loo qeexi karaa. <br>
-    2) let: Wuxuu leeyahay block scope Waa la cusboonaysiin karaa laakiin dib looma qeexi karo <br>
-    3) const: Wuxuu leeyahay block scope Qiimihiisa lama cusboonaysiin karo lamana qeexi karo mar labaad
-    </p>
-
-    <h1>2</h1>
-    <p>marka aad og tahay in qiimaha variable-ka uu isbeddeli doono </p>
-    <h1>3 </h1>
-    <p>error</p>
-    <h1> 4</h1>
-    <p>
-         var magac = "Ahmed"; <br>
-        let da'da = 25;<br>
-        const dalka = "Somalia";
-       
-    </p>
-    <h1>5</h1>
-    <p>let iyo const</p>
-    <h1>6</h1>
-    <p>
-        String<br>
-        Number<br>
-        Boolean<br>
-        int<br>
-        double<br>
-    </p>
-    <h1>7</h1>
-    <p>
-        "Hello" → String  <br>
-100 → Number<br>
-true → Boolean<br>
-null → Null<br>
-    </p>
-    <h1>8</h1>
-    <p>true / false</p>
-    <h1>9</h1>
-    <p>
-        undefined → value lama siin  <br>
-null → intentionally empty<br>
-10.
-    </p>
-    <h1>10</h1>
-    <p>
-        let name = "Ali";   <br>
-let age = 20;<br>
-let Student = true;<br>
-    </p>
-
-    <h1>11</h1>
-    <p>
-        +<br>
--<br>
-*<br>
-/<br>
-%<br>
-    </p>
-    <h1>12</h1>
-    <p>
-        15
-    </p>
-    <h1>13</h1>
-    <p>13</p>
-    <h1>14</h1>
-    <p>wuxuu soo saaraa remainder-ka</p>
-    <h1>15</h1>
-    <p> console.log(5 * 2); <br>
-    console.log(10 / 2);   <br>
-    console.log(10 % 3);  <br>
-</p>
-<h1>16</h1>
-<p>
-    let x = 10;
 let y = 5;
 
 console.log(x + y);
-</p>
-<h1>17</h1>
-<p>
-    let name = "Ali";
+    </pre>
+
+    <hr>
+
+    <h2>17. Different Variables</h2>
+
+    <pre>
+let name = "Ali";
+
 let age = 20;
+
 let sax = true;
 
 console.log(name, age, sax);
-</p>
-<h1>18</h1>
-<p>
-    sababtoo ah data type-ka si automatic ah ayuu isu beddeli karaa.
-</p>
-<h1>19</h1>
-<p>
-    105
-</p>
-<h1>20</h1>
-<p>
-    let price = 100;
-    let tax = 20;
-    let total = price + tax;
-    console.log(total);
-</p>
+    </pre>
+
+    <hr>
+
+    <h2>18. Weakly Typed Language</h2>
+
+    <p>
+        JavaScript waa weakly typed language sababtoo ah
+        data type-ka si automatic ah ayuu isu beddeli karaa.
+    </p>
+
+    <hr>
+
+    <h2>19. Output-ka Code-kan</h2>
+
+    <pre>
+let x = 10;
+let y = "5";
+
+console.log(x + y);
+
+// Output = 105
+    </pre>
+
+    <hr>
+
+    <h2>20. Total Price Program</h2>
+
+    <pre>
+let price = 100;
+let tax = 20;
+
+let total = price + tax;
+
+console.log(total);
+    </pre>
+
+
+  
 </body>
 </html>
